@@ -1,0 +1,12 @@
+[
+  { "week": 1, "topic": "Introduction to Embedded Systems" },
+  { "week": 2, "topic": "Arduino C Programming Basics" },
+  { "week": 3, "topic": "Controlling DC Motors with Arduino" },
+  { "week": 4, "topic": "Using Temperature and Gas Sensors" },
+  { "week": 5, "topic": "Building an Environment Monitor System" },
+  { "week": 6, "topic": "Using LCDs for Output" },
+  { "week": 7, "topic": "Combining Sensors with Display Output" },
+  { "week": 8, "topic": "Smart Greenhouse Mini Project" },
+  { "week": 9, "topic": "Report Writing and Poster Creation" },
+  { "week": 10, "topic": "Tech Fair Presentation" }
+]

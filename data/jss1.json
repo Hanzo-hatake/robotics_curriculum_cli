@@ -1,0 +1,12 @@
+[
+  { "week": 1, "topic": "Introduction to Robotics" },
+  { "week": 2, "topic": "Understanding Sensors and Actuators" },
+  { "week": 3, "topic": "Basic Programming Concepts" },
+  { "week": 4, "topic": "Using Scratch with Robotics" },
+  { "week": 5, "topic": "Simple Robotic Movement" },
+  { "week": 6, "topic": "Obstacle Avoidance" },
+  { "week": 7, "topic": "Line Following Robot" },
+  { "week": 8, "topic": "Project Planning" },
+  { "week": 9, "topic": "Building a Mini Robot" },
+  { "week": 10, "topic": "Project Presentation" }
+]

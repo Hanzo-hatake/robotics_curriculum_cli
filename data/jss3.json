@@ -1,0 +1,12 @@
+[
+  { "week": 1, "topic": "Digital vs Analog Signals in Robotics" },
+  { "week": 2, "topic": "Advanced Arduino Components: Servo Motors" },
+  { "week": 3, "topic": "Creating Motion with Servos" },
+  { "week": 4, "topic": "Ultrasonic Sensor for Distance Measurement" },
+  { "week": 5, "topic": "Combining Input and Output in Projects" },
+  { "week": 6, "topic": "Motor Drivers and Wheels – Movement Basics" },
+  { "week": 7, "topic": "Building a Mini Car Robot" },
+  { "week": 8, "topic": "Testing and Calibration of Robot Movement" },
+  { "week": 9, "topic": "Mini Car Maze Challenge" },
+  { "week": 10, "topic": "Presentation and Certificate Awards" }
+]

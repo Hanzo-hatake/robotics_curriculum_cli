@@ -1,0 +1,12 @@
+[
+  { "week": 1, "topic": "Review of JSS1 Robotics Concepts" },
+  { "week": 2, "topic": "Electronic Components and Breadboarding" },
+  { "week": 3, "topic": "Intro to Arduino and Microcontrollers" },
+  { "week": 4, "topic": "LEDs and Buzzers – Controlling Output" },
+  { "week": 5, "topic": "Reading Input from Sensors (e.g. LDR)" },
+  { "week": 6, "topic": "Building a Simple Light Sensor System" },
+  { "week": 7, "topic": "Intro to Logic Gates with Practical Demos" },
+  { "week": 8, "topic": "Programming Arduino with Blocks" },
+  { "week": 9, "topic": "Mini Project – Smart Light or Buzzer" },
+  { "week": 10, "topic": "Presentation and Peer Review" }
+]

@@ -1,0 +1,12 @@
+[
+  { "week": 1, "topic": "Career Paths in Robotics & AI" },
+  { "week": 2, "topic": "Using Artificial Intelligence in Robotics" },
+  { "week": 3, "topic": "Voice Recognition with Arduino or Raspberry Pi" },
+  { "week": 4, "topic": "Basic Computer Vision Concepts" },
+  { "week": 5, "topic": "Obstacle Avoidance with AI Logic" },
+  { "week": 6, "topic": "Machine Learning in Simple Robots" },
+  { "week": 7, "topic": "Cloud Integration & Data Logging" },
+  { "week": 8, "topic": "Building a Smart Robot Assistant" },
+  { "week": 9, "topic": "Demo Day Preparations" },
+  { "week": 10, "topic": "Final Showcase + Graduation" }
+]

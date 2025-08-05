@@ -1,0 +1,12 @@
+[
+  { "week": 1, "topic": "Working with Multiple Sensors" },
+  { "week": 2, "topic": "WiFi and Bluetooth Basics in Robotics" },
+  { "week": 3, "topic": "Remote Control using Bluetooth" },
+  { "week": 4, "topic": "Voice-Controlled Robot Concepts" },
+  { "week": 5, "topic": "Internet of Things (IoT) in Schools" },
+  { "week": 6, "topic": "Home Automation Mini Demo" },
+  { "week": 7, "topic": "Security Alarm with Motion Detection" },
+  { "week": 8, "topic": "Integrating Multiple Modules" },
+  { "week": 9, "topic": "Final Project – IoT-based Security System" },
+  { "week": 10, "topic": "Peer Feedback and Exhibition" }
+]
